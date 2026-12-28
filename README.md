@@ -10,7 +10,6 @@ market modelling.
 
 ## Project Deliverables
 
-- [Full Strategy Report](report/alzheimers_market_strategy_report.pdf)
 - [Market Sizing Model](models/market_sizing.xlsx)
 - [Market Intelligence Dashboard](report/market_intelligence_dashboard.pdf)
 
